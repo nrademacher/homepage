@@ -19,7 +19,7 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"@sveltejs/adapter-auto": "^8.0.0",
+		"@sveltejs/adapter-auto": "^9.0.0",
 		"@sveltejs/kit": "^3.1.0",
 		"@sveltejs/load-config": "^0.2.3",
 		"@tailwindcss/vite": "^4.3.3",
@@ -27,7 +27,7 @@
 		"eslint": "^10.13.0",
 		"eslint-plugin-svelte": "^3.23.1",
 		"globals": "^17.13.0",
-		"oxfmt": "^0.74.0",
+		"oxfmt": "^0.81.0",
 		"svelte": "^5.57.2",
 		"svelte-check": "^4.7.7",
 		"tailwindcss": "^4.3.3",
